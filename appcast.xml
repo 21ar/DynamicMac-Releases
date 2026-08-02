@@ -3,12 +3,12 @@
     <channel>
         <title>DynamicMac</title>
         <item>
-            <title>1.1.1</title>
-            <pubDate>Sun, 02 Aug 2026 08:37:51 +0000</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <title>1.1.2</title>
+            <pubDate>Sun, 02 Aug 2026 08:51:45 +0000</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/21ar/DynamicMac-Releases/main/DynamicMac-1.1.1.zip" length="13185305" type="application/octet-stream" sparkle:edSignature="SNhi7rHQyQEysFm2Fvl3JfkRxVipzVaHS1i15hkpEuXZ+Ze1gqdKN/7z3SyOb9PP9zer34lU0FZJii9hRUFdDw=="/>
+            <enclosure url="https://raw.githubusercontent.com/21ar/DynamicMac-Releases/main/DynamicMac-1.1.2.zip" length="13185433" type="application/octet-stream" sparkle:edSignature="7kenauLfZlMDbp8InYHI6vmiYUBl037PNu6CCg78Lnvqki3TixPZBPr+usBL8ACBoiPonZKHjsJNNH01uzUhBQ=="/>
         </item>
     </channel>
 </rss>
